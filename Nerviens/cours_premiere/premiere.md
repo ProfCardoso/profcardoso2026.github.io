@@ -170,6 +170,12 @@ title: Cours de Première NSI
     </div>
     </a> 
 
+    <a class="boite-tp" href="./projet_2/seance_3_5_tiles.html">
+    <div >
+      <h3> Seance 3 et demi : Tuiles et Tilemaps </h3>
+    </div>
+    </a> 
+
     <a class="boite-tp" href="./projet_2/documentation-pyxel.pdf">
     <div >
       <h3> Documentation : Pyxel </h3>
