@@ -126,9 +126,35 @@ def collision(ax, ay, aw, ah, bx, by, bw, bh):
     return ax < bx + bw and ax + aw > bx and ay < by + bh and ay + ah > by
 
 def touche_un_mur(x, y, w, h, murs):
+    """
+    Fonction qui test si un des murs de la liste murs passé en paramètre touche un joueur de coordonnées x, y, w, h.
+
+    Param :
+    :x int:
+    :y int:
+    :w int:
+    :h int:
+    :murs list[tuple[int]]:
+    
+    Renvoie :
+    :bool:
+    """
     pass
 
 def touche_l_arrivee(x, y, w, h, arrivee):
+    """
+    Fonction qui test si une arrivee du tuple passé en paramètre touche un joueur de coordonnées x, y, w, h.
+
+    Param :
+    :x int:
+    :y int:
+    :w int:
+    :h int:
+    :arrivee tuple[int]:
+    
+    Renvoie :
+    :bool:
+    """
     pass
 
 def update():
@@ -162,6 +188,12 @@ def draw():
     
     # Affichage du joueur
     pyxel.rect(joueurx, joueury, joueurw, joueurh, 11)
+
+    if touche_un_mur( # a remplir ) :
+        # affiche le texte collision
+
+    if touche_l_arrivee( # a remplir ) :
+        # affiche le texte fin   
 
 pyxel.run(update, draw)
 ```

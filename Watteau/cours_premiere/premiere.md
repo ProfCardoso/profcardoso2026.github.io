@@ -110,11 +110,6 @@ title: Cours de Première NSI
     <a class="boite-bonus" href="./liste_tuple/exercice_bonus.html">
       <h3>⭐ Exercice Bonus ⭐</h3>
     </a>
-
-    
-
-    
-    
     <a class="boite-bonus" href="./liste_tuple/activite_noel.html">
       <h3>🎄 Exercice de Noël bonus 🎄</h3>
     </a>
@@ -122,6 +117,27 @@ title: Cours de Première NSI
   </div>
 </div>
 
+## Thème 4 : Encodage de caractère
+
+<div class="cours-section">
+  <div class="boites-lecons">
+  <a class="boite-tp" href="./encodage_carac/activite_encodage.html">
+      <h3>Activité Préparatoire : Décodage</h3>
+    </a>
+    <a class="boite" href="./encodage_carac/encodage_caractere.html">
+      <h3>Encodage des caractères</h3>
+    </a>
+
+  <!-- 
+
+    <a class="boite-tp" href="./encodage_carac/encodage_python.html">
+      <h3>Encodage en Python</h3>
+    </a>
+
+    -->
+
+  </div>
+</div>
 
 ---
 
@@ -143,39 +159,31 @@ title: Cours de Première NSI
 
 <div class="cours-section">
   <div class="boites-lecons">
-
-   
-
     <a class="boite" href="./jeu_de_test_documentation/docstring.html">
     <div >
       <h3> Documentation: docstring </h3>
     </div>
     </a> 
-
     <a class="boite" href="./projet_2/seance_decouverte_pyxel.html">
     <div >
       <h3> Seance découverte Pyxel</h3>
     </div>
     </a> 
-
     <a class="boite" href="./projet_2/seance_2_deplacement.html">
     <div >
       <h3> Seance 2 : Déplacement</h3>
     </div>
     </a> 
-
     <a class="boite" href="./projet_2/seance_3_collision.html">
     <div >
       <h3> Seance 3 : Collision</h3>
     </div>
     </a> 
-
     <a class="boite-tp" href="./projet_2/seance_3_5_tiles.html">
     <div >
       <h3> Seance 3 et demi : Tuiles et Tilemaps </h3>
     </div>
     </a> 
-
     <a class="boite-tp" href="./projet_2/documentation-pyxel.pdf">
     <div >
       <h3> Documentation : Pyxel </h3>
@@ -183,6 +191,8 @@ title: Cours de Première NSI
     </a> 
   </div>
 </div>
+
+
 
 <!-- 
 
@@ -203,25 +213,7 @@ title: Cours de Première NSI
   </div>
 </div>
 
-## Thème 5 : Encodage de caractère
 
-<div class="cours-section">
-  <div class="boites-lecons">
-
-    <a class="boite-tp" href="./encodage_carac/activite_encodage.html">
-      <h3>Activité Préparatoire</h3>
-    </a>
-
-    <a class="boite" href="./encodage_carac/encodage_caractere_correction.html">
-      <h3>Encodage des caractères</h3>
-    </a>
-
-    <a class="boite-tp" href="./encodage_carac/encodage_python.html">
-      <h3>Encodage en Python</h3>
-    </a>
-
-  </div>
-</div>
 
 
 ## Thème 6 : Dictionnaire
