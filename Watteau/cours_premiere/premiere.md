@@ -184,6 +184,11 @@ title: Cours de Première NSI
       <h3> Seance 3 et demi : Tuiles et Tilemaps </h3>
     </div>
     </a> 
+    <a class="boite-tp" href="./projet_2/seance_4.html">
+    <div >
+      <h3> Seance 4 : Gérer les collisions </h3>
+    </div>
+    </a> 
     <a class="boite-tp" href="./projet_2/documentation-pyxel.pdf">
     <div >
       <h3> Documentation : Pyxel </h3>
