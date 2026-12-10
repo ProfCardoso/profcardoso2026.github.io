@@ -11,11 +11,11 @@ title: Projet Python
 
 ### Reprise du projet à partir de celui de la séance précédente
 
-Voici le code de la séance précédente : <a href="Rendu_4.py"> Rendu 4</a>. Vous pouvez le tester pour comparer avec votre programme.
+Voici le code de la séance précédente : <a href="Rendu_3.py"> Rendu 3</a>. Vous pouvez le tester pour comparer avec votre programme.
 
 ## Code à Faire
 
-Vous aidez un collègue pour developper un petit jeu dont voici le cahier des charges
+Vous aidez un collègue pour développer un petit jeu dont voici le cahier des charges :
 
 ### Cahier des charges
 
@@ -30,8 +30,6 @@ Le code final sera à copier coller dans le rapport suivant : <a href="Rapport_4
 
 ```python
 import pyxel
-
-
 
 LARGEUR_ECRAN = 128
 HAUTEUR_ECRAN = 128
@@ -117,13 +115,13 @@ pyxel.run(update, draw)
 
 ### Partie A : Empecher une collision
 
-Maintenant que nous savons détecter une collision, le but et de l'éviter pour empecher votre joueur de rentrer dedans.
+Maintenant que nous savons détecter une collision, le but est de l'éviter pour empêcher votre joueur de rentrer dedans.
 
 Dans cette première partie, vous devrez écrire les fonctions:
 - dans_ecran(x, y):
 - touche_un_mur()
 
-Et empecher le déplacement du joueur si celui-ci rencontre un mur.
+Et empêcher le déplacement du joueur si celui-ci rencontre un mur.
 
 ### Partie B : Supprimer des objets après collision
 
