@@ -189,6 +189,11 @@ title: Cours de Première NSI
       <h3> Seance 4 : Gérer les collisions </h3>
     </div>
     </a> 
+    <a class="boite" href="./projet_2/seance_finale.html">
+    <div >
+      <h3> Seance Finale </h3>
+    </div>
+    </a> 
     <a class="boite-tp" href="./projet_2/documentation-pyxel.pdf">
     <div >
       <h3> Documentation : Pyxel </h3>
